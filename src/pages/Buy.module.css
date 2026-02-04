@@ -1,0 +1,144 @@
+.checkoutContainer {
+  width: 95%;
+  max-width: 900px;
+  margin: 40px auto;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Progress Bar */
+.progressContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  position: relative;
+  flex: 1;
+  justify-content: center;
+  text-align: center;
+}
+
+.circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ccc;
+  color: white;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  transition: background 0.3s;
+}
+
+.label {
+  position: absolute;
+  top: 40px;
+  font-size: 14px;
+  color: #555;
+}
+
+.line {
+  height: 2px;
+  background: #ddd;
+  flex: 1;
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  right: -50%;
+  z-index: 1;
+}
+
+/* Active and Completed States */
+.active .circle {
+  background: #8e24aa;
+}
+
+.completed .circle {
+  background: #4caf50;
+}
+
+.completed .line {
+  background: #4caf50;
+}
+
+/* Content Section */
+.contentArea {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.content {
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 30px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.prevBtn,
+.nextBtn {
+  background: #8e24aa;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.prevBtn[disabled],
+.nextBtn[disabled] {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.prevBtn:hover,
+.nextBtn:hover {
+  background: #7b1fa2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .checkoutContainer {
+    width: 95%;
+  }
+
+  .label {
+    font-size: 12px;
+    top: 35px;
+  }
+
+  .circle {
+    width: 26px;
+    height: 26px;
+    font-size: 12px;
+  }
+
+  .content {
+    padding: 20px;
+  }
+
+  .buttons {
+    flex-direction: column;
+  }
+
+  .prevBtn,
+  .nextBtn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,376 @@
+.orderContainer {
+  max-width: 600px;
+  margin: 0 auto 40px auto;
+  padding: 32px;
+  background: linear-gradient(180deg, #fff9f0 0%, #fef7e0 100%);
+  border-radius: 24px;
+  box-shadow: 0 25px 80px rgba(245, 158, 11, 0.2);
+  font-family: "Poppins", sans-serif;
+  animation: slideUp 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.heroHeader {
+  text-align: center;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  padding: 32px 24px;
+  border-radius: 20px;
+  margin: -32px -32px 32px -32px;
+  color: white;
+  box-shadow: 0 15px 50px rgba(245, 158, 11, 0.4);
+}
+
+.heading {
+  font-size: 2.2rem;
+  font-weight: 900;
+  margin: 0 0 8px 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.orderCount {
+  font-size: 1.1rem;
+  font-weight: 600;
+  opacity: 0.95;
+}
+
+.subHeading {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #92400e;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.box {
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  margin-bottom: 24px;
+  border: 2px solid #fef3c7;
+  box-shadow: 0 10px 30px rgba(245, 158, 11, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.box:hover {
+  transform: translateY(-2px);
+}
+
+.addressDetails {
+  background: linear-gradient(145deg, #fffaf0, #fef7e0);
+  padding: 20px;
+  border-radius: 16px;
+  border-left: 4px solid #f59e0b;
+}
+
+.addressTitle {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #7c2d12;
+  margin: 0 0 8px 0;
+}
+
+.valueText {
+  font-size: 1rem;
+  color: #92400e;
+  margin: 4px 0;
+  font-weight: 500;
+}
+
+.itemsList {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.itemRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px dashed #fde68a;
+}
+
+.itemRow:last-child {
+  border-bottom: none;
+}
+
+.itemInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.itemTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #92400e;
+}
+
+.itemQty {
+  font-size: 0.9rem;
+  color: #7c2d12;
+}
+
+.itemPrice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  text-align: right;
+}
+
+.itemTotal {
+  font-weight: 800;
+  color: #f59e0b !important;
+  font-size: 1.1rem;
+}
+
+.select {
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 16px;
+  border-radius: 16px;
+  border: 2px solid #fde68a;
+  background: #fff9f0;
+  color: #92400e;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(245, 158, 11, 0.15);
+  transition: all 0.3s ease;
+}
+
+.select:focus {
+  outline: none;
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.2);
+}
+
+.summary {
+  background: linear-gradient(145deg, #fffaf0, #fef3c7);
+  padding: 24px;
+  border-radius: 20px;
+  margin: 24px 0;
+  border: 2px solid #fde68a;
+  box-shadow: 0 15px 40px rgba(245, 158, 11, 0.2);
+}
+
+.priceRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 1.1rem;
+  color: #92400e;
+  font-weight: 600;
+}
+
+.divider {
+  border: none;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #f59e0b, transparent);
+  margin: 16px 0;
+}
+
+.finalTotal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: #7c2d12;
+  padding-top: 12px;
+  border-top: 3px solid #f59e0b;
+}
+
+.finalTotal strong {
+  font-size: 1.8rem;
+  color: #f59e0b;
+  text-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+}
+
+.orderBtn {
+  width: 100%;
+  margin-top: 32px;
+  padding: 20px 0;
+  font-size: 1.3rem;
+  font-weight: 900;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: white;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 25px 70px rgba(245, 158, 11, 0.5);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.orderBtn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #d97706, #b45309);
+  box-shadow: 0 35px 90px rgba(217, 119, 6, 0.7);
+  transform: translateY(-3px);
+}
+
+.orderBtn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+  transform: none;
+}
+
+@media (max-width: 480px) {
+  .orderContainer {
+    margin: 10px;
+    padding: 24px 20px;
+  }
+
+  .heroHeader {
+    margin: -24px -20px 24px -20px;
+    padding: 24px 20px;
+  }
+
+  .heading {
+    font-size: 1.8rem;
+  }
+
+  .box {
+    padding: 20px;
+  }
+
+  .orderBtn {
+    font-size: 1.1rem;
+    padding: 18px 0;
+  }
+}
+
+
+
+
+
+
+
+
+/* .orderContainer {
+  max-width: 480px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.heading {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+.subHeading {
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.box {
+  background: #fafafa;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #eee;
+}
+
+.valueText {
+  font-size: 15px;
+  color: #555;
+}
+
+.itemRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed #ddd;
+  font-size: 14px;
+}
+
+.itemRow:last-child {
+  border-bottom: none;
+}
+
+.select {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.summary {
+  background: #f1f5ff;
+  padding: 15px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+.summary p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.totalAmount {
+  margin-top: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #2a55e5;
+}
+
+.orderBtn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff4d4d, #ff6969);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.orderBtn:hover {
+  background: linear-gradient(135deg, #e63e3e, #ff5252);
+}
+
+@media (max-width: 480px) {
+  .orderContainer {
+    margin: 10px;
+    padding: 15px;
+  }
+
+  .heading {
+    font-size: 20px;
+  }
+
+  .orderBtn {
+    font-size: 16px;
+  }
+} */

@@ -1,0 +1,407 @@
+.cartWrapper {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  max-width: 1300px;
+  margin: auto;
+  background: linear-gradient(180deg, #fff9f0 0%, #fef7e0 100%);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(245, 158, 11, 0.15);
+}
+
+.left {
+  flex: 3;
+}
+
+.heading {
+  font-size: 28px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  color: #7c2d12;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 28px;
+}
+
+.card {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 6px 30px rgba(245, 158, 11, 0.15);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 40px rgba(245, 158, 11, 0.3);
+}
+
+.img {
+  width: 100%;
+  height: 180px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.cardDetails {
+  margin-top: 20px;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #92400e;
+}
+
+.price {
+  margin: 8px 0;
+  color: #d97706;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.qtyBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 14px 0;
+  justify-content: center;
+}
+
+.qtyBtn {
+  background: #fde68a;
+  border: none;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: #92400e;
+  font-weight: 700;
+  transition: background 0.3s ease;
+}
+
+.qtyBtn:hover {
+  background: #fcd34d;
+}
+
+.qty {
+  font-size: 18px;
+  font-weight: 700;
+  color: #7c2d12;
+}
+
+.subtotal {
+  margin: 8px 0;
+  font-weight: 600;
+  color: #7c2d12;
+  text-align: center;
+}
+
+.removeBtn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 16px;
+  background: #dc2626;
+  border: none;
+  border-radius: 16px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background 0.3s ease;
+}
+
+.removeBtn:hover {
+  background: #b91c1c;
+}
+
+.right {
+  flex: 1.2;
+  position: sticky;
+  top: 20px;
+}
+
+.summaryBox {
+  padding: 30px;
+  background: white;
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(245, 158, 11, 0.15);
+  text-align: center;
+}
+
+.summaryTitle {
+  font-size: 22px;
+  font-weight: 800;
+  color: #92400e;
+  margin-bottom: 24px;
+}
+
+.lineItem {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0;
+  font-size: 18px;
+  color: #92400e;
+  font-weight: 600;
+}
+
+.divider {
+  margin: 24px 0;
+  border-top: 1.5px solid #fde68a;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 22px;
+  font-weight: 900;
+  color: #f59e0b;
+}
+
+.total {
+  font-weight: 900;
+  font-size: 24px;
+  color: #f59e0b;
+}
+
+.checkoutBtn {
+  width: 100%;
+  margin-top: 28px;
+  padding: 18px 0;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: white;
+  font-size: 18px;
+  font-weight: 900;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  box-shadow: 0 20px 60px rgba(245, 158, 11, 0.5);
+  transition: all 0.3s ease;
+}
+
+.checkoutBtn:hover {
+  background: linear-gradient(135deg, #d97706, #b45309);
+  box-shadow: 0 25px 70px rgba(217, 119, 6, 0.7);
+}
+
+/* Empty Cart */
+.empty {
+  font-size: 24px;
+  text-align: center;
+  padding: 60px 0;
+  color: #a0522d;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .cartWrapper {
+    flex-direction: column;
+  }
+  .right {
+    position: relative;
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .heading {
+    font-size: 24px;
+  }
+}
+
+
+
+
+
+
+
+/* .cartWrapper {
+  display: flex;
+  gap: 30px;
+  padding: 30px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+.left {
+  flex: 3;
+}
+
+.heading {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.img {
+  width: 100%;
+  height: 180px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.cardDetails {
+  margin-top: 12px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.price {
+  margin: 5px 0;
+  color: #6a1b9a;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.qtyBox {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.qtyBtn {
+  background: #e8d5f7;
+  border: none;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.qty {
+  font-size: 16px;
+}
+
+.subtotal {
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+.removeBtn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #ff4d4f;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.right {
+  flex: 1.2;
+  position: sticky;
+  top: 20px;
+}
+
+.summaryBox {
+  padding: 20px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.summaryTitle {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.lineItem {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.divider {
+  margin: 15px 0;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.total {
+  color: #6a1b9a;
+}
+
+.checkoutBtn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: #6a1b9a;
+  color: white;
+  font-size: 15px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.checkoutBtn:hover {
+  background: #53147d;
+}
+
+.empty {
+  font-size: 22px;
+  text-align: center;
+  padding: 40px;
+  color: gray;
+}
+
+@media (max-width: 900px) {
+  .cartWrapper {
+    flex-direction: column;
+  }
+
+  .right {
+    position: relative;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .heading {
+    text-align: center;
+  }
+}
+ */

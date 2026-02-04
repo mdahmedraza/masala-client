@@ -1,0 +1,111 @@
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+  gap: 30px;
+}
+
+.left {
+  flex: 1;
+}
+
+.mainImg {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.thumbnailRow {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.right {
+  flex: 1;
+  padding: 10px;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.category {
+  margin: 10px 0;
+  color: #666;
+}
+
+.priceRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #e63946;
+}
+
+.cutPrice {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.discount {
+  background: #e63946;
+  padding: 3px 8px;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.ratingRow {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.review {
+  margin-left: 10px;
+  color: #555;
+}
+
+.sectionTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 20px 0 10px 0;
+}
+
+.featureList {
+  padding-left: 20px;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px;
+  font-size: 20px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .mainImg {
+    height: 300px;
+  }
+}

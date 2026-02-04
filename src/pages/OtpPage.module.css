@@ -1,0 +1,167 @@
+.otpWrapper {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom, #fde8f2, #ffe9de);
+  font-family: "Inter", sans-serif;
+}
+
+.otpCard {
+  width: 380px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* --- Banner Section --- */
+.otpTop {
+  background: linear-gradient(90deg, #e02b8a, #b92b8a);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+}
+
+.bannerLeft {
+  display: flex;
+  flex-wrap: wrap;
+  width: 60%;
+  gap: 8px;
+}
+
+.product {
+  position: relative;
+  background: white;
+  border-radius: 8px;
+  padding: 4px;
+  width: 65px;
+  text-align: center;
+  color: #000;
+  font-size: 12px;
+}
+
+.product img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.product p {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background: #e02b8a;
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 4px;
+  border-radius: 3px;
+  margin: 0;
+}
+
+.bannerRight {
+  width: 35%;
+  text-align: right;
+}
+
+.bannerRight h2 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.bannerRight p {
+  font-size: 14px;
+}
+
+/* --- OTP Section --- */
+.otpContent {
+  padding: 24px;
+  text-align: center;
+}
+
+.otpContent h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.otpInputs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.otpInputs input {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.otpInputs input:focus {
+  border-color: #b92b8a;
+}
+
+.timer {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #777;
+}
+
+.resendBtn {
+  background: none;
+  border: none;
+  color: #b92b8a;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.verifyBtn {
+  background: #b92b8a;
+  color: #fff;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 16px;
+  transition: background 0.2s ease;
+}
+
+.verifyBtn:hover {
+  background: #a02276;
+}
+
+.terms {
+  margin-top: 18px;
+  font-size: 11px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.terms a {
+  color: #b92b8a;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .otpCard {
+    width: 90%;
+  }
+
+  .otpInputs input {
+    width: 40px;
+    height: 40px;
+  }
+}

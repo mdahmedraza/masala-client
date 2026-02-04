@@ -1,0 +1,121 @@
+.reviewsContainer {
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 800px;
+  margin: 0 auto;
+  font-family: "Inter", sans-serif;
+}
+
+.heading {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* LEFT SIDE */
+.leftSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 120px;
+}
+
+.avgRating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ratingValue {
+  font-size: 48px;
+  font-weight: 700;
+  color: #00b67a;
+  line-height: 1;
+}
+
+.starIcon {
+  color: #00b67a;
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.ratingCount {
+  margin-top: 8px;
+  color: #777;
+  font-size: 14px;
+  text-align: center;
+}
+
+.ratingCount span {
+  color: #777;
+  font-weight: 500;
+}
+
+/* RIGHT SIDE */
+.rightSection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ratingRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.label {
+  width: 90px;
+  font-size: 14px;
+  color: #333;
+}
+
+.barContainer {
+  flex: 1;
+  height: 8px;
+  background-color: #f2f2f2;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 8px;
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.count {
+  width: 50px;
+  text-align: right;
+  font-size: 13px;
+  color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .leftSection {
+    flex-direction: row;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .ratingValue {
+    font-size: 36px;
+  }
+}
